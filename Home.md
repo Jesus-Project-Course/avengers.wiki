@@ -4,4 +4,4 @@ Hola mundo
 
 ### Para mayor informacion
 
-Escribame aqui
+[Escribame aqui](https://github.com/YzusG/avengers/wiki/Contact)
